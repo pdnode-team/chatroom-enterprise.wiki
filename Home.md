@@ -1,5 +1,8 @@
 Welcome to the chatroom-enterprise wiki!
-Welcome to the chatroom-enterprise wiki!
+
+**Only the code is publicly available. Unauthorized copying, reproduction, or borrowing is prohibited.**
+
+**This codebase is not open source. Please carefully review the open source definition.**
 
 **only Chinese**
 
